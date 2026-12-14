@@ -4,8 +4,9 @@ import { TechStack } from '@/components/TechStack'
 
 export default function TechPage() {
   usePageMeta(
-    'Tech Stack | Codenstack',
-    'The modern, proven technologies Codenstack uses: React, Node.js, Python, FastAPI, SQL, MongoDB and more.',
+    'Tech Stack | React, Node.js, Python, AI & More — Codenstack',
+    'The modern, proven technologies Codenstack uses to build SaaS and custom software: React, Next.js, Node.js, Python, FastAPI, PostgreSQL, MongoDB and OpenAI.',
+    '/tech',
   )
   return (
     <>

@@ -5,8 +5,9 @@ import { Services } from '@/components/Services'
 
 export default function ServicesPage() {
   usePageMeta(
-    'Services | Codenstack',
-    'Web application development, AI & voice automation, custom dashboards and API development, with live demos of products we have built.',
+    'Services | Custom Software, AI Voice Agents & SaaS Development — Codenstack',
+    'Web application development, AI voice agents, HRMS software, CRM development and custom SaaS solutions. Live demos of every product we have built.',
+    '/services',
   )
   return (
     <>

@@ -8,8 +8,9 @@ import { Reveal, SectionHeading } from '@/components/Reveal'
 
 export default function Home() {
   usePageMeta(
-    'Codenstack | Software studio for growing businesses',
-    'Codenstack is a small, focused software studio building custom web apps, dashboards and AI automation for growing businesses.',
+    'Codenstack | AI, SaaS & Custom Software Solutions',
+    'Codenstack builds custom SaaS, HRMS software, AI voice agents and CRM solutions for growing businesses. Talk directly to the developer. Live demos available.',
+    '/',
   )
 
   return (

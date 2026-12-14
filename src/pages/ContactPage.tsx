@@ -3,8 +3,9 @@ import { PageHeader, usePageMeta } from '@/components/PageHeader'
 
 export default function ContactPage() {
   usePageMeta(
-    'Contact | Codenstack',
-    'Get in touch with Codenstack. Email ayush.vishnoi@codenstack.in or send us a message.',
+    'Contact | Start Your Project — Codenstack',
+    'Get in touch with Codenstack to discuss your custom software, SaaS, HRMS or AI voice agent project. Email ayush.vishnoi@codenstack.in or send a message.',
+    '/contact',
   )
   return (
     <>

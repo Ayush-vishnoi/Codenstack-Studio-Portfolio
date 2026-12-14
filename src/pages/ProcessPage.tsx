@@ -4,8 +4,9 @@ import { Process } from '@/components/Process'
 
 export default function ProcessPage() {
   usePageMeta(
-    'How We Work | Codenstack',
-    'Discover, Design, Build, Deploy & Support: a simple, transparent four-step process.',
+    'How We Work | Transparent 4-Step Process — Codenstack',
+    'Discover, Design, Build, Deploy & Support: a simple, transparent four-step custom software development process with live previews and no surprises.',
+    '/process',
   )
   return (
     <>
