@@ -11,7 +11,7 @@ export function Footer() {
         <div>
           <Logo tone="dark" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">
-            A small software studio building HRMS, e-commerce and AI voice solutions.
+            AI agents, voice automation and custom SaaS solutions for growing businesses.
           </p>
           <p className="mt-3 font-mono text-[11px] tracking-[0.3em] text-slate-500 uppercase">{site.tagline}</p>
         </div>

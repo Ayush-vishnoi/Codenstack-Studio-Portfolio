@@ -8,8 +8,8 @@ import { Reveal, SectionHeading } from '@/components/Reveal'
 
 export default function Home() {
   usePageMeta(
-    'Codenstack | AI, SaaS & Custom Software Solutions',
-    'Codenstack builds custom SaaS, HRMS software, AI voice agents and CRM solutions for growing businesses. Talk directly to the developer. Live demos available.',
+    'Codenstack | AI Agents, Automation & SaaS Development',
+    'Codenstack builds AI voice agents, intelligent automation, custom SaaS, CRM and e-commerce solutions to help businesses automate operations and scale smarter.',
     '/',
   )
 
@@ -22,9 +22,10 @@ export default function Home() {
         <Reveal className="mx-auto max-w-4xl px-5">
           <p className="font-mono text-xs tracking-[0.25em] text-teal-700 uppercase">Why Codenstack</p>
           <p className="mt-6 text-2xl leading-snug font-semibold tracking-tight text-navy text-pretty md:text-[2.1rem] md:leading-[1.3]">
-            We’re a small studio on purpose. That means fewer meetings, faster decisions, and the person you talk to is{' '}
-            <span className="mark mark-teal">the person writing your code</span>. We’d rather build one thing well than
-            promise ten.
+            We build{' '}
+            <span className="mark mark-teal">intelligent AI agents</span> and custom software that automates the
+            work slowing your business down. Fewer meetings, faster decisions, and the person you talk to is always{' '}
+            <span className="mark mark-iris">the person building your product</span>.
           </p>
         </Reveal>
       </section>
@@ -53,7 +54,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services preview */}
+      {/* Services preview — first 4 only */}
       <section className="py-10 md:py-12">
         <div className="mx-auto max-w-6xl px-5">
           <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
@@ -65,11 +66,11 @@ export default function Home() {
               to="/services"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-iris hover:text-indigo-700"
             >
-              See services & our work <Icon name="arrowRight" size={16} />
+              See all services & our work <Icon name="arrowRight" size={16} />
             </Link>
           </div>
           <ul className="divide-y divide-slate-200 border-y border-slate-200">
-            {services.map((s, i) => (
+            {services.slice(0, 4).map((s, i) => (
               <li key={s.title}>
                 <Link
                   to="/services"
@@ -109,7 +110,9 @@ export default function Home() {
               {process.map((step, i) => (
                 <li key={step.title} className="border-l-2 border-mint/60 pl-4">
                   <p className="font-mono text-xs text-iris">0{i + 1}</p>
-                  <p className="mt-1 font-bold text-navy">{step.title}</p>
+                  <Link to="/process" className="mt-1 block font-bold text-navy hover:text-teal-700">
+                    {step.title}
+                  </Link>
                 </li>
               ))}
             </ol>

@@ -12,20 +12,21 @@ export function Hero() {
         <div className="hero-in">
           <p className="font-mono text-xs tracking-[0.3em] text-slate-500 uppercase">{site.tagline}</p>
           <h1 className="mt-5 text-4xl leading-[1.08] font-extrabold tracking-tight text-navy text-balance sm:text-5xl lg:text-[3.5rem]">
-            Software that helps <span className="mark mark-teal">growing businesses</span> work{' '}
-            <span className="mark mark-iris">smarter</span>.
+            Build Smarter.{' '}
+            <span className="mark mark-teal">Automate More.</span>{' '}
+            <span className="mark mark-iris">Scale Faster.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
-            Codenstack is a small, focused software studio. We design and build custom web apps, dashboards and AI
-            automation, and we stay with you long after launch.
+            Codenstack builds intelligent AI agents, voice automation systems and custom SaaS applications that
+            streamline operations, enhance customer experiences and help growing businesses scale.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Link to="/services" className="btn-primary justify-center px-6 py-3.5">
-              Explore Services <Icon name="arrowRight" size={18} />
+              Explore AI Solutions <Icon name="arrowRight" size={18} />
             </Link>
             <Link to="/contact" className="btn-secondary justify-center px-6 py-3.5">
-              Contact Us
+              Discuss Your Project
             </Link>
           </div>
 
@@ -68,7 +69,7 @@ function HeroVisual() {
           <span className="text-teal-600">$</span> codenstack deploy
         </p>
         <p className="text-slate-500">
-          <span className="text-iris">✓</span> discover · design · build
+          <span className="text-iris">✓</span> ai agent · automate · build
         </p>
         <p className="text-slate-500">
           <span className="text-iris">✓</span> live in production<span className="caret">_</span>

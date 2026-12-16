@@ -12,7 +12,7 @@ export function Products() {
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading
           eyebrow="Our work · Live demos"
-          title="Products we've built and shipped"
+          title="AI solutions and software we've built"
           description="Proof of what these services look like in practice. Open any demo and click around; logins are on each card."
         />
 
@@ -24,7 +24,11 @@ export function Products() {
 
         <div className="grid gap-6 md:grid-cols-2">
           {products.map((p, i) => (
-            <Reveal key={p.id} delay={(i % 2) * 100}>
+            <Reveal
+              key={p.id}
+              delay={(i % 2) * 100}
+              className={p.featured ? 'md:col-span-2' : ''}
+            >
               <ProductCard product={p} onDetails={() => setSelected(p)} />
             </Reveal>
           ))}
@@ -38,7 +42,13 @@ export function Products() {
 
 function ProductCard({ product: p, onDetails }: { product: Product; onDetails: () => void }) {
   return (
-    <article className="card group flex h-full flex-col overflow-hidden">
+    <article className={`card group flex h-full flex-col overflow-hidden${p.featured ? ' ring-2 ring-teal-500/40' : ''}`}>
+      {p.featured && (
+        <div className="flex items-center gap-2 border-b border-teal-100 bg-gradient-to-r from-mint/20 to-iris/10 px-6 py-2.5">
+          <Icon name="sparkle" size={14} className="text-teal-700" />
+          <span className="font-mono text-[11px] font-semibold tracking-widest text-teal-700 uppercase">Flagship Solution</span>
+        </div>
+      )}
       <ProductShot product={p} />
       <div className="flex flex-1 flex-col p-6">
         <div className="flex items-start justify-between gap-4">
